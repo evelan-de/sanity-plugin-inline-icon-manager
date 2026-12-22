@@ -3,7 +3,7 @@
  * Provides a convenient wrapper around Sanity's useTranslation hook
  */
 
-import { useTranslation as useSanityTranslation } from 'sanity'
+import { useTranslation as useSanityTranslation } from 'sanity/i18n'
 
 import { PLUGIN_NAMESPACE } from '../i18n/bundles'
 

@@ -1,6 +1,5 @@
 import { Badge, Card, Text } from '@sanity/ui'
-// eslint-disable-next-line import/no-named-as-default
-import styled from 'styled-components'
+import { styled } from 'styled-components'
 
 export const PaginationButton = styled.button`
   border: none;

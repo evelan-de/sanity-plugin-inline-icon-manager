@@ -65,7 +65,7 @@ module.exports = {
     "linebreak-style": ["warn", "unix"],
   },
   ignorePatterns: [
-    ".eslintrc.js",
+    ".eslintrc.cjs",
     "*.config.*",
   ],
   overrides: [

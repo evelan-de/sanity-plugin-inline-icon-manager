@@ -18,29 +18,22 @@
   },
   "license": "MIT",
   "author": "Evelan",
-  "type": "commonjs",
+  "type": "module",
   "exports": {
     ".": {
       "source": "./src/index.ts",
-      "import": "./dist/index.mjs",
-      "require": "./dist/index.js",
-      "default": "./dist/index.mjs"
+      "default": "./dist/index.js"
     },
     "./types": {
       "source": "./src/exports/types/index.ts",
-      "import": "./dist/types.mjs",
-      "require": "./dist/types.js",
-      "default": "./dist/types.mjs"
+      "default": "./dist/types.js"
     },
     "./renderer": {
       "source": "./src/exports/components/IconInlineRenderer/index.ts",
-      "import": "./dist/renderer.mjs",
-      "require": "./dist/renderer.js",
-      "default": "./dist/renderer.mjs"
+      "default": "./dist/renderer.js"
     },
     "./package.json": "./package.json"
   },
-  "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "typesVersions": {
     "*": {
@@ -56,9 +49,7 @@
     "dist",
     "renderer.js",
     "types.js",
-    "sanity.json",
-    "src",
-    "v2-incompatible.js"
+    "src"
   ],
   "sideEffects": false,
   "scripts": {
@@ -75,8 +66,8 @@
     "@ai-sdk/openai": "2.0.51",
     "@iconify/react": "4.1.1",
     "@iconify/utils": "2.1.9",
-    "@sanity/incompatible-plugin": "1.0.5",
-    "@sanity/studio-secrets": "4.0.2",
+    "@sanity/icons": "3.7.4",
+    "@sanity/studio-secrets": "5.0.2",
     "@sanity/ui": "3.1.14",
     "ai": "5.0.68",
     "html-react-parser": "5.2.17",
@@ -89,13 +80,13 @@
     "@commitlint/cli": "19.8.1",
     "@commitlint/config-conventional": "19.8.1",
     "@iconify/types": "2.0.0",
-    "@sanity/pkg-utils": "10.4.13",
-    "@sanity/plugin-kit": "4.0.20",
+    "@sanity/pkg-utils": "14.3.6",
+    "@sanity/plugin-kit": "12.2.0",
     "@sanity/semantic-release-preset": "6.0.0",
     "@types/react": "19.2.14",
     "@types/styled-components": "5.1.36",
-    "@typescript-eslint/eslint-plugin": "8.57.2",
-    "@typescript-eslint/parser": "8.57.2",
+    "@typescript-eslint/eslint-plugin": "8.58.0",
+    "@typescript-eslint/parser": "8.58.0",
     "eslint": "8.57.1",
     "eslint-config-prettier": "10.1.8",
     "eslint-config-sanity": "7.1.4",
@@ -110,20 +101,40 @@
     "npm-run-all": "4.1.5",
     "prettier": "3.8.1",
     "prettier-plugin-packagejson": "2.4.5",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-is": "19.2.4",
     "rimraf": "5.0.1",
-    "sanity": "5.18.0",
-    "styled-components": "6.3.12",
-    "typescript": "5.8.3"
+    "sanity": "^7.1.0",
+    "styled-components": "6.7.0",
+    "typescript": "^6.0.3"
   },
   "peerDependencies": {
     "@ai-sdk/openai": "^2",
-    "react": "^19",
-    "sanity": "^5"
+    "react": "^19.2.2",
+    "sanity": "^6.28.0 || ^7.0.0",
+    "styled-components": "^6.1.15"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12"
+  },
+  "sanityPlugin": {
+    "verifyPackage": {
+      "bannedFiles": false,
+      "oxfmt": false,
+      "oxlint": false
+    }
+  },
+  "inlinedDependencies": {
+    "@ai-sdk/provider": "2.0.0",
+    "dompurify": "3.5.2"
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/index.js",
+      "./types": "./dist/types.js",
+      "./renderer": "./dist/renderer.js",
+      "./package.json": "./package.json"
+    }
   }
 }
