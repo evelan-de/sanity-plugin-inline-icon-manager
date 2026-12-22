@@ -39,7 +39,7 @@ Powered by [Iconify](https://iconify.design/)
 
 ## ⚡️ Features
 
-- Sanity v3 plugin
+- Sanity Studio v6 and v7 plugin
 - Customizable icons
 - SVG code stored in Sanity
 - Media preview component for your entry

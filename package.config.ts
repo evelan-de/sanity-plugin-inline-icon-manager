@@ -1,13 +1,12 @@
-// CommonJS-compatible config to avoid ESM import issues during build
-// eslint-disable-next-line @typescript-eslint/no-var-requires
-const { defineConfig } = require('@sanity/pkg-utils')
+import { defineConfig } from '@sanity/pkg-utils'
 
-module.exports = defineConfig({
+export default defineConfig({
   dist: 'dist',
   tsconfig: 'tsconfig.dist.json',
+  sideEffects: false,
 
   // Remove this block to enable strict export validation
-  extract: {
+  tsdoc: {
     rules: {
       // 'ae-forgotten-export': 'off',
       'ae-incompatible-release-tags': 'off',

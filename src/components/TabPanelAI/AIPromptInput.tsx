@@ -1,7 +1,7 @@
 import { SearchIcon } from '@sanity/icons'
 import { Box, Button, Card, Flex, Select, Text, TextArea } from '@sanity/ui'
 import { useCallback, useMemo, useState } from 'react'
-import { useCurrentLocale } from 'sanity'
+import { useCurrentLocale } from 'sanity/i18n'
 
 import { useAISettings, useAvailableModels } from '../../hooks/useAISettings'
 import { useTranslation } from '../../hooks/useTranslation'

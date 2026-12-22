@@ -1,5 +1,5 @@
 *.js
-.eslintrc.js
+.eslintrc.cjs
 commitlint.config.js
 dist
 lint-staged.config.js

@@ -40,11 +40,14 @@ const useInputSetup = (
   }, [objectInputProps.value])
 
   useEffect(() => {
+    setSanityUserCanEdit(!objectInputProps.readOnly)
+  }, [objectInputProps.readOnly])
+
+  useEffect(() => {
     setSanityFieldPath(objectInputProps.path)
     setSanityPatch(objectInputProps.onChange)
     setSanityPathFocus(objectInputProps.onPathFocus)
     setSanityToast(sanityToast)
-    setSanityUserCanEdit(!objectInputProps.readOnly)
     setIconifyEndpoint(pluginOptions?.customEndpoint ?? DEFAULT_API_URL)
     if (pluginOptions?.customPalette) setPluginOptionCustomPalette(pluginOptions.customPalette)
     if (pluginOptions?.storeInlineSvg) {

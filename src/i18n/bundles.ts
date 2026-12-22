@@ -3,7 +3,7 @@
  * Defines translation bundles for English and German locales
  */
 
-import { defineLocaleResourceBundle } from 'sanity'
+import { defineLocaleResourceBundle } from 'sanity/i18n'
 
 // Define the namespace for our plugin
 export const PLUGIN_NAMESPACE = '@evelan-de/sanity-plugin-inline-icon-manager'
